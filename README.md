@@ -41,24 +41,26 @@ O processo de produção foi dividido em etapas:
 ## Estrutura do Projeto
 
 ```text
-pausa-nerd/
+prompts-podcast/
 │
 ├── README.md
 │
-├── roteiro/
-│   └── roteiro-episodio.md
+├── outputs/
+│   └── podcast_editado.mp3
+│   └── podcast_naoeditado.mp3
 │
-├── identidade-visual/
-│   └── capa-podcast.png
+├── prompts-podcast/
+│   └── Capa.md
+│   └── Titulo.md
+│   └── Roteiro.md
+│   └── image.png
 │
-├── audio/
-│   └── narracao.mp3
+├── src/
+│   └── capa.png
 │
 └── video/
     └── episodio-final.mp4
 ```
-
-*Observação: a estrutura representa uma sugestão de organização dos arquivos do projeto.*
 
 ## Considerações Finais
 
