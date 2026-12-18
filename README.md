@@ -1,5 +1,7 @@
 # Pausa Nerd — Produção de Podcast com Inteligência Artificial
 
+![Capa do Pausa Nerd](src/capa.png)
+
 **Pausa Nerd — O universo gamer em uma boa conversa.**
 
 ## Sobre o Projeto
@@ -57,9 +59,7 @@ prompts-podcast/
 │
 ├── src/
 │   └── capa.png
-│
-└── video/
-    └── episodio-final.mp4
+
 ```
 
 ## Considerações Finais
